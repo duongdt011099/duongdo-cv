@@ -6,3 +6,8 @@ let w=0,i=0,del=false;const el=document.getElementById('type');
  i+=del?-1:1;setTimeout(t,del?35:70)})();
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+// Years of experience: career started July 2021
+(function(){const s=new Date(2021,6,1),n=new Date();
+ let y=n.getFullYear()-s.getFullYear();
+ if(n<new Date(n.getFullYear(),6,1))y--;
+ document.querySelectorAll('.yrs').forEach(e=>e.textContent=Math.max(y,0));})();
